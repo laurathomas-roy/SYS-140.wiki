@@ -9,3 +9,7 @@
  - how exactly does Linux work compared to Windows? MacOS?
 
 Overall, had fun exploring something new and learning more about binary
+
+9/4 Update:
+
+Finished the lab with ease as I finally was able to access the desktops. I find it fascinating that you can simulate a computer inside of a computer!
