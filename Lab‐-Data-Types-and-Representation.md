@@ -1,0 +1,4 @@
+
+I really enjoyed doing this lab, as I feel like it helped me understand the way files are represented digitally. As well as this, it was extremely interesting to find “hidden messages” and information hidden within the files. For example, I found it fascinating that you could trace back where an image was created, as the Champlain logo example was created in Adobe Photoshop. The third part of the assignment helped me understand signed and unsigned numbers a bit more, too. However, I still don’t feel I fully understand the way negative and positive numbers can change based on a single bit. Lastly, the games definitely helped me understand more about hex and binary! I began to see a pattern that I hadn’t seen before in hex, and that is extremely beneficial to me.
+
+Overall, I ran into no issues during this lab. I simply found it extremely fun!
