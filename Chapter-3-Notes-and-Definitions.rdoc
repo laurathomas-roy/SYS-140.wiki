@@ -1,0 +1,45 @@
+Notes:
+-Processor basically decides power of the computer
+   AKA CPU
+-Processor speeds measured in GHz
+   Today's PCs run at 6GHz
+-Buses are used to move ones and zeros
+   Carry 64 or 128 bits at a time
+   External data buses allow computers to communicate with external sources e.g. printer
+-ALUs do all calculations for computer
+-Larger buses heightens performance
+-Pipelines = multiple buses
+   Faster processes
+   Clock speed + process, same with changing structure of pipeline
+-Caches hold data/calcs/instructions
+-Data kept in 3 places for CPU: motherboard memory, cache, hard drive
+-Multi-threading and HT
+   Thread: small piece of an application that an operating system can process
+   Threads share resources with other threads
+   Other threads execute at same time to stop delay
+-Bus speed contributes to speed of computer
+-Dual core processor: two cores in same unit
+   Multi-core: multiple cores
+   Improves multitasking or running big applications
+-GPU lowers system workload
+-Virtualization: having one or two virtual machines on the same pc
+   Includes VMware
+   Allows certain software to be put on certain operating systems
+-Processors by intel are rated by family numbers
+   i7, i5, pentium, etc.
+-Processor cooling methods: heat sink, fan, thermal paste, liquid cooling, etc.
+-Processor upgrades depend on motherboard ability
+-Throttle management: controlling CPU speed, helps conserve power
+-Overclocking: changing bus speed to boost CPU speed
+
+Definitions:
+
+Cache: Cache memory is an extremely fast memory system, which aims to speed up processor operations. It is the fastest method of storage for information, as the CPU checks the cache first.
+Clocking: Motherboards create a clock cycle, and data is able to be sent four times in each cycle. The clock signal represents a sin wave, and one cycle occurs every 2π.
+ALU: Arithmetic Logic Unit, does all calculations and computations for the computer
+Busses: electronic lines that transport binary information
+Two types: internal and external
+Pipelines: separate internal buses that operate simultaneously within the processors
+Graphics Processing Unit (GPU): GPUs provide greater video performance and less battery usage. As well as this, the GPU can overall increase the system’s performance.
+Processor Cooling: Certain parts of the processors are turned off when they are not being used or are slowed down. As well as this, methods such as fans or liquid cooling prevent the risk of overheating.
+Chipsets: Chips on the motherboard that allow the computer to complete certain tasks, such as controlling how much memory a computer has.
