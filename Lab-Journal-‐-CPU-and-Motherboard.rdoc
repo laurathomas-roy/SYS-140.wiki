@@ -1,0 +1,10 @@
+Threads- components of the CPU which can handle instructions and process
+ More threads, more processes can occur at the same time
+ However, more stress on computer
+CPU reaches 100% with 6 threads @ full power
+
+I still don’t know exactly how threads work(???), but I believe this exercise helped me understand a bit more. I really liked seeing how the computer reacted in real time in response to additional work loads, and it’s fascinating to understand how things work the way they do.
+
+Researching the iPhone XR was extremely surprising, as our phones contain extremely similar power to our computers, with a clock speed of 2490 MHz. This is surprisingly smaller than the computer’s clock speed. The only difference, which was barely noticeable, was the size of the cache in the iPhone XR compared to the computer.
+
+Part four was extremely interesting, as it dove into the different kinds of processors and how they can be used for different purposes. I liked comparing the two processors, Xeon and Celeron, and seeing why they are implemented in the places they are. 
