@@ -1,0 +1,5 @@
+Downloading a potentially harmful file onto my computer was very interesting, as the VM eliminated risks of losing personal information. I found it fascinating that we are able to run a computer inside of a computer!
+
+There was a lot in the program I did not understand, such as the special registers and the program control. However, seeing how the RAM took the instructions and utilized them to send information to the register was extremely helpful. It was also helpful to create the instructions for the RAM.
+
+One part of this lab that was interesting was the “difficulty” of adding two values to a different register. It showed me how exactly the computer completes tasks and how more complex tasks would take a much longer time. As well as this, seeing the implemented instruction types the CPU already knows was nice, as I learned more about how the computer thinks. The one thing I didn’t understand was the Status Flag when we compared two registers. What does it do? Is it a boolean response?
