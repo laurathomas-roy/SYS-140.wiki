@@ -1,0 +1,13 @@
+**Design Overview**  
+Bloom’s Taxonomy shows the pyramid to design, moving from remembrance to creation. This idea can be applied to the design of computers and the components. 
+
+**Computer Design System**  
+Computer-aided design and computer-aided manufacturing systems are utilized to help create things. These workstations need different specifications than gaming PCs, home servers, and so on. Each system serves a different purpose, meaning they should utilize different specifications to make performance as effective as possible. 
+
+**Design**  
+All of the hardware components need to work together, and should be coordinated to improve performance. There is much to consider when designing a motherboard, such as chipset, CPU size and cooling, RAM, and nanotechnology. In regards to the power supply, the wattage is the most important thing to weigh when choosing. As well as this, it is important to notice noise, number of cables, and type. Air filters also should be considered when buying PSUs. The storage subsystem includes a multitude of options, ranging from SSDs to flash storage. Audio design includes speakers and audio ports, and things such as microphones and port connectivity should be considered. Display design includes size, number of displays, and more. Mobility design is stationed towards mobile devices, such as smartphones. While they cannot be upgraded, the components which are included in the system are extremely important to provide the best user experience. This includes the processor that is used, as well as the memory and power supply. Different mobile devices serve different purposes, so making sure the proper hardware is utilized is very important.
+
+**Troubleshooting Overview**  
+Circling back to Bloom’s taxonomy, being able to solve and evaluate technology problems is a high-level skill. It needs lots of perseverance and logic. There are steps to logically troubleshoot, starting with identifying the problem. Having the user try to recreate the problem may solve a lot of problems in the long run, as it could be a very simple fix. Next, establishing a theory of probable cause is important. This can be done by checking the boot process. Intermittent device failure is the symptom of a faulty device that is shown with irregular problems. This can be on any of the hardware, and is extremely difficult to diagnose. Once a theory is established, the theory should be tested. Next, a plan of action should be implemented. For the last two steps, it is important to ensure the computer is working properly and document the outcomes. Even with the problem being solved, it's important to document what was done and provide feedback. A common way to provide this feedback is through troubleshooting flowcharts. 
+
+
