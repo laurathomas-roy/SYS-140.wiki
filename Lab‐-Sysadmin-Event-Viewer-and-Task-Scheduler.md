@@ -1,0 +1,3 @@
+Question #1: Someone could possibly use the Task Scheduler maliciously to remotely make something run at a scheduled time, such as malware. On top of this, Task Scheduler allows a task to run regardless of if the user is logged on or not, meaning a malicious task is able to run in the background without the user’s knowledge. 
+
+Question #2: The event viewer can be extremely beneficial when reviewing a security incident due to the ability to select time frames, what is being viewed, and the details for each event. In the case of a security breach or any similar incident, the event viewer could help to analyze what exactly happened and give some vital information to trace it back to the source. 
