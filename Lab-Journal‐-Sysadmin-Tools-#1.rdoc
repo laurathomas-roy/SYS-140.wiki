@@ -1,0 +1,30 @@
+*Psinfo:* The psinfo tool gathers all of the vital information on the system being used, such as the owner, number of processors, and the install date of the system. There are several parameters used by psinfo, including:
+  -u: specifies optional user name for login to remote computer
+  -p: specifies optional password for user name
+  -h: shows installed hotfixes
+  -s: shows installed applications
+  -d: shows disk volume info
+  -c: prints in CSV format
+  -t: overrides default delimiter for -c
+
+*Du*: Disk Usage, or DU, gathers the disk usage space for the specified directory, showing the total size of a directory with subdirectories by default. It allows to specify, using parameters such as:
+  -c: prints the output as a CSV
+  -l: specifies the subdirectory depth
+  -n: stops recursion
+  -v: shows size of intermediate directories in KB
+  -u: counts each instance of hardlinked files
+  -q: quiet
+
+*Hex2dec*: The hex2dec tool allows the user to convert hexadecimal numbers to decimal numbers, and vice versa. This is done simply by including the prefix of 0x or x before hexadecimal values to signify which way the conversion is occurring. For example, if 10 is placed in the console, this would read as a decimal input. If 0x10 or x10 was inputted, this was read as a hexadecimal input.
+
+*Whois*: The whois tool can look up information on a website based upon its DNS name or IP address, including servers, creation, and contact information. Running whois on a website can be beneficial for analyzing websites and their histories, especially in websites that are suspected of criminal or malicious activity. It contains one parameter (-v), which allows the command to print the whois information for referrals. 
+
+*Coreinfo*: Coreinfo shows the information about the processors in the system, and is able to specify different categories and sections related to the processors, such as the information of the cache. Without selecting any of the given parameters, coreinfo displays all information except for the parameter -v. Coreinfo uses the following parameters for further information on the cache topology of the system and the system itself:
+  -c: dumps information of the cores
+  -f: dumps information on core features
+  -g: dumps information on the groups
+  -l: dumps information on the caches
+  -n: dumps information on the NUMA (???) nodes
+  -s: dumps information on the sockets
+  -m: dumps the NUMA access cost
+  -v: dumps virtualization related features (support for second level address translation, etc.)
