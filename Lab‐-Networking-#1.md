@@ -1,0 +1,3 @@
+This lab was incredibly useful to complete, as it showed me how to navigate across operating systems. As well as this, it showed me the process the computer took to route to the other system. As a Security Operations Intern, I found this lab beneficial, as I can contribute ideas to my own work when I begin to build the Elastic Stack. Another benefit of working through this lab came through learning more about terminal commands and how exactly they work.
+
+I did not run into any problems while completing this lab, except for confusion on which website I was directed to. This was an easy fix, however, as I realized I just needed to type in the IP address from my Linux OS.
