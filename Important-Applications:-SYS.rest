@@ -1,0 +1,31 @@
+XAMPP:
+  "XAMPP is a free and open-source cross-platform web server solution stack package developed by Apache Friends, consisting mainly of the Apache HTTP Server, MariaDB database, and interpreters for scripts written in the PHP and Perl programming languages."
+Wireshark:
+  "Wireshark is a free and open-source packet analyzer. It is used for network troubleshooting, analysis, software and communications protocol development, and education."
+hexed.it:
+  client-side javascript based hex editor, "HexEd.it displays binary/hexadecimal data as a grid of cells with editable hex codes. A text representation is shown aside of the hex codes, and supports more than 50 different encodings, including EBCDIC, IBM437, IBM866, ISO-8859-1 to -16, KOI8-R/-U and many more."
+cpux.net:
+  "Test your CPU at maximum load, increasing or decreasing the load on your discretion"
+CPU-OS Simulator:
+  "a combined CPU simulator and an OS simulator. This educational software is designed to support computer education through simulations of modern CPU and Operating System for the learners and teachers of computer organization and architecture"
+7-zip:
+  "7-Zip is a free and open-source file archiver, a utility used to place groups of files within compressed containers known as 'archives'."
+Process Explorer:
+  "Process Explorer is a free Windows task manager and system monitoring tool that details which programs in a user's system have a specific file or directory open"
+Volatility (vol.exe):
+  "Volatility can be used during an investigation to link artifacts from the device, network, file system, and registry to ascertain the list of all running processes, active and closed network connections, running Windows command prompts, screenshots, and clipboard contents that ran within the timeframe of the incident."
+DISKPART (windows tool):
+  "Diskpart is a command-line utility in Windows operating systems (OSs) that is used to manage disks, partitions and volumes."
+Sysinternals Suite:
+  "The Suite is a bundling of the following selected Sysinternals Utilities: AccessChk, AccessEnum, AdExplorer, AdInsight, AdRestore, Autologon, Autoruns, BgInfo, BlueScreen, CacheSet, ClockRes, Contig, Coreinfo, Ctrl2Cap, DebugView, Desktops, Disk2vhd, DiskExt, DiskMon, DiskView, Disk Usage (DU), EFSDump, FindLinks, Handle, Hex2dec, Junction, LDMDump, ListDLLs, LiveKd, LoadOrder, LogonSessions, MoveFile, NotMyFault, NTFSInfo, PendMoves, PipeList, PortMon, ProcDump, Process Explorer, Process Monitor, PsExec, PsFile, PsGetSid, PsInfo, PsKill, PsList, PsLoggedOn, PsLogList, PsPasswd, PsPing, PsService, PsShutdown, PsSuspend, PsTools, RAMMap, RDCMan, RegDelNull, RegHide, RegJump, Registry Usage (RU), SDelete, ShareEnum, ShellRunas, Sigcheck, Streams, Strings, Sync, Sysmon, TCPView, VMMap, VolumeID, WhoIs, WinObj, ZoomIt"
+htop iotop (linux):
+  "htop shows per process I/O only, so when the kernel e.g. flushes buffers htop will show nothing. iotop shows both disk IO counters and per process counters."
+apache2:
+  "Apache is a web server software that is responsible for accepting HTTP requests from visitors and sending them back the requested information in the form of web pages. Or in simpler terms, it allows visitors to view content on your website."
+TCPView:
+  "TCPView is a Windows program that will show you detailed listings of all TCP and UDP endpoints on your system, including the local and remote addresses and state of TCP connections. On Windows Server 2008, Vista, and XP, TCPView also reports the name of the process that owns the endpoint. TCPView provides a more informative and conveniently presented subset of the Netstat program that ships with Windows. The TCPView download includes Tcpvcon, a command-line version with the same functionality."
+hashcat:
+  password cracker
+
+
+**sources: wikipedia, application forums**
